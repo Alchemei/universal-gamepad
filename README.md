@@ -9,8 +9,8 @@ A professional, high-performance gamepad management application designed for PC.
 ## ✨ Features
 
 <p align="center">
-  <img src="screenshot.png" width="45%" />
-  <img src="screenshot2.png" width="45%" />
+  <img src="one.png" width="45%" />
+  <img src="two.png" width="45%" />
 </p>
 
 - **Multi-Controller Support:** Connect and manage multiple controllers simultaneously.
